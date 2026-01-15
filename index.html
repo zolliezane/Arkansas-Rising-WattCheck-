@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arkansas Rising WattCheck</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @media print {
+        body * {
+          visibility: hidden;
+        }
+        .printable-area, .printable-area * {
+          visibility: visible;
+        }
+        .printable-area {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100%;
+          padding: 2rem;
+        }
+        .no-print {
+          display: none !important;
+        }
+      }
+      @keyframes pulse-red {
+        0%, 100% {
+          box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+        }
+        50% {
+          box-shadow: 0 0 0 10px rgba(239, 68, 68, 0);
+        }
+      }
+
+      .animate-pulse-red {
+        animation: pulse-red 2s infinite;
+      }
+    </style>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: '#15803d', // Green-700
+              '50': '#f0fdf4',
+              '100': '#dcfce7',
+              '200': '#bbf7d0',
+              '300': '#86efac',
+              '400': '#4ade80',
+              '500': '#22c55e',
+              '600': '#16a34a',
+              '700': '#15803d',
+              '800': '#166534',
+              '900': '#14532d',
+              '950': '#052e16',
+            },
+            accent: {
+              DEFAULT: '#facc15', // Yellow-400
+              '50': '#fefce8',
+              '100': '#fef9c3',
+              '200': '#fef08a',
+              '300': '#fde047',
+              '400': '#facc15',
+              '500': '#eab308',
+              '600': '#ca8a04',
+              '700': '#a16207',
+              '800': '#854d0e',
+              '900': '#713f12',
+              '950': '#422006',
+            },
+            dark: '#111827', // Gray-900
+          }
+        }
+      }
+    }
+  </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.36.0",
+    "react-dropzone": "https://esm.sh/react-dropzone@^14.3.8"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-100 dark:bg-dark">
+    <div id="root"></div>
+  </body>
+</html>

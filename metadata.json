@@ -1,0 +1,8 @@
+{
+  "name": "Arkansas Rising WattCheck",
+  "description": "Track your power. Protect your wallet. An application to monitor electricity usage in kWh, detect overcharging or billing errors, and provide alerts and insights.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
